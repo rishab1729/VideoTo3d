@@ -1,0 +1,35 @@
+# === Source videos (large, personal captures - not meant for the repo) ===
+*.mp4
+*.MOV
+*.mov
+*.avi
+*.mkv
+
+# === Source photos (real property photos from a client shoot - not ours to publish) ===
+enfused/
+
+# === Generated pipeline data (regenerate via run_pipeline.bat, see README) ===
+gaussian-splatting/data/
+gaussian-splatting/output/
+
+# === Downloaded third-party binaries (see README for download steps) ===
+gaussian-splatting/viewers/
+
+# === Generated web viewer (large embedded scan data, regenerate per README) ===
+gaussian-splatting/web_viewer/*.html
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+
+# === Misc build/log noise ===
+*.log
